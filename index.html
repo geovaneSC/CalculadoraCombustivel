@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Calculadora de Combustível</title>
+</head>
+<body>
+
+    <header class="container-fluid p-2 d-flex align-items-center" style="background-color:rgba(150, 0, 0, 1)">
+        <div>
+            <img class="top img-fluid" style="max-height: 50px;" src="img/logo.png" alt="">
+        </div>
+        <div class="ms-2 mt-1">
+            <p class="text-white mb-0">Calculadora de Combustível</p>
+        </div>
+    </header>
+
+    <section class="container mt-5">
+        <li>O valor seria o que você vai pagar pelo combustível</li>
+        <li>O preço por litro seria quanto vale um litro de combustível</li>
+    </section>
+
+    <section class="container mt-5">
+        <form class="shadow p-3 mb-5 bg-body-tertiary rounded d-flex flex-column flex-md-row justify-content-center"
+              action="" method="get">
+
+            <div class="p-2">
+                <label class="label-control p-1" for="valor">VALOR</label>
+                <input class="form-control" placeholder="EX: 50" type="number" name="valor" id="valor" >
+            </div>
+
+            <div class="p-2">
+                <label class="label-control p-1" for="PLitro">PREÇO POR LITRO</label>
+                <input class="form-control" placeholder="EX: 5.50 "type="number" name="PLitro" id="PLitro">
+            </div>
+
+            <div class="p-2 d-flex align-items-end">
+                <input class="btn btn-outline-success w-100" type="button" value="Calcular" onclick="cal()">
+            </div>
+
+        </form>
+
+        <div>
+            <p class="text-center" id="res">...</p>
+        </div>
+    </section>
+
+    <script src="js/calculadora.js"></script>
+
+</body>
+</html>
